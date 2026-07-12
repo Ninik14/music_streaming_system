@@ -1,0 +1,146 @@
+═══════════════════════════════════════════════
+      GeorgianMusic Streaming - ანგარიში
+═══════════════════════════════════════════════
+
+თარიღი: 2025-12-20
+
+სიმღერების სტატისტიკა
+-----------------
+ჯამური სიმღერები:13
+  - პოპ: 5
+  - როკ: 4
+  - კლასიკური: 4
+
+ᲛᲝᲛᲮᲛᲐᲠᲔᲑᲚᲔᲑᲘᲡ ᲡᲢᲐᲢᲘᲡᲢᲘᲙᲐ:
+---------------------------
+რეგისტრირებული მომხმარებლები: 5
+  - პრემიუმ აბონენტები: 2
+  - უფასო მომხმარებლები: 3
+
+ᲤᲘᲜᲐᲜᲡᲣᲠᲘ ᲐᲜᲒᲐᲠᲘᲨᲘ:
+-------------------
+ყოველთვიური შემოსავალი პრემიუმებიდან: 22.98 ლარი
+ყველაზე პოპულარული არტისტი: Queen
+
+TOP 10 ᲡᲘᲛᲦᲔრა (რეიტინგით):
+-----------------------------
+1. Bohemian Rhapsody - Queen  4.9/5.0 (3 რეიტინგი)
+2. Clair de Lune - Debussy  4.9/5.0 (1 რეიტინგი)
+3. Blinding Lights - The Weekend  4.8/5.0 (1 რეიტინგი)
+4. Symphony No. 5 - Beethoven  4.8/5.0 (1 რეიტინგი)
+5. Moonlight Sonata - Ludwig van Beethoven  4.7/5.0 (1 რეიტინგი)
+6. Shape of You - Ed Sheeran  4.7/5.0 (1 რეიტინგი)
+7. Hotel California - Eagles  4.7/5.0 (1 რეიტინგი)
+8. Sweet Child O' Mine - Guns N' Roses  4.7/5.0 (2 რეიტინგი)
+9. Billie Jean - Michael Jackson  4.7/5.0 (3 რეიტინგი)
+10. Stairway to Heaven - Led Zeppelin  4.6/5.0 (1 რეიტინგი)
+
+TOP 10 ᲡᲘᲛᲦᲔᲠᲘ (მოსმენებით):
+------------------------------
+1. Bohemian Rhapsody - Queen  4 მოსმენა
+2. Billie Jean - Michael Jackson  3 მოსმენა
+3. Stairway to Heaven - Led Zeppelin  2 მოსმენა
+4. Bad Guy - Billie Eilish  2 მოსმენა
+5. Sweet Child O' Mine - Guns N' Roses  2 მოსმენა
+6. Blinding Lights - The Weekend  1 მოსმენა
+7. Moonlight Sonata - Ludwig van Beethoven  1 მოსმენა
+8. Four Seasons: Spring - Vivaldi  1 მოსმენა
+9. Shape of You - Ed Sheeran  1 მოსმენა
+10. Hotel California - Eagles  1 მოსმენა
+
+TOP 5 ᲛᲝᲛᲮᲛᲐᲠᲔᲑᲔᲚᲘ (მოსმენილი დრო):
+------------------------------------
+1. mari_beats - 0.4 საათი (Premium)
+2. dato_rock - 0.4 საათი (Premium)
+3. nino_classic - 0.4 საათი (Free)
+4. giorgi_music - 0.3 საათი (Free)
+5. luka_pop - 0.2 საათი (Free)
+
+ᲓᲔᲢᲐᲚᲣᲠᲘ ᲡᲢᲐᲢᲘᲡᲢᲘᲙᲐ ᲟᲐᲜᲠᲔᲑᲘᲡ ᲛᲘᲮᲔᲓᲕᲘᲗ:
+-----------------------------------------
+
+POP ᲛᲣᲡᲘᲙᲐ (PopSong):
+   ჯამური სიმღერები: 5
+
+   სიმღერების სია:
+   • P001 - Billie Jean - Michael Jackson (3:39) Chart Topper
+     მოსმენები: 3 | რეიტინგი: 4.7/5.0
+
+   ჯამური მოსმენები: 3
+   საშუალო რეიტინგი: 4.7/5.0
+   Chart Toppers: 1
+
+   • P002 - Blinding Lights - The Weekend (3:20) Chart Topper
+     მოსმენები: 1 | რეიტინგი: 4.8/5.0
+
+   ჯამური მოსმენები: 4
+   საშუალო რეიტინგი: 4.7/5.0
+   Chart Toppers: 2
+
+   • P003 - Shape of You - Ed Sheeran (3:53) 
+     მოსმენები: 1 | რეიტინგი: 4.7/5.0
+
+   ჯამური მოსმენები: 5
+   საშუალო რეიტინგი: 4.7/5.0
+   Chart Toppers: 2
+
+   • P004 - Bad Guy - Billie Eilish (3:14) Chart Topper
+     მოსმენები: 2 | რეიტინგი: 4.2/5.0
+
+   ჯამური მოსმენები: 7
+   საშუალო რეიტინგი: 4.6/5.0
+   Chart Toppers: 3
+
+   • P005 - Rolling in the Deep - Adele (3:48) Chart Topper
+     მოსმენები: 1 | რეიტინგი: 4.6/5.0
+
+   ჯამური მოსმენები: 8
+   საშუალო რეიტინგი: 4.6/5.0
+   Chart Toppers: 4
+
+ როკ ᲛᲣᲡᲘᲙᲐ (RockSong):
+   ჯამური სიმღერები: 4
+
+   სიმღერების სია:
+   • R001 - Bohemian Rhapsody - Queen (5:54) Intensity: 9/10 | Solo: ✓
+     მოსმენები: 4 | რეიტინგი: 4.9/5.0
+   • R002 - Stairway to Heaven - Led Zeppelin (8:02) Intensity: 8/10 | Solo: ✓
+     მოსმენები: 2 | რეიტინგი: 4.6/5.0
+   • R003 - Hotel California - Eagles (6:30) Intensity: 7/10 | Solo: ✓
+     მოსმენები: 1 | რეიტინგი: 4.7/5.0
+   • R004 - Sweet Child O' Mine - Guns N' Roses (5:56) Intensity: 8/10 | Solo: ✓
+     მოსმენები: 2 | რეიტინგი: 4.7/5.0
+
+   ჯამური მოსმენები: 9
+   საშუალო რეიტინგი: 4.8/5.0
+   საშუალო ინტენსივობა: 8.0/10
+   Guitar Solos: 4
+
+ᲙᲚᲐᲡᲘᲙᲣᲠᲘ ᲛᲣᲡᲘᲙᲐ (ClassicalSong):
+   ჯამური სიმღერები: 4
+
+   სიმღერების სია:
+   • C001 - Moonlight Sonata - Ludwig van Beethoven (5:30)
+     Era: Romantic | Instruments: Piano
+     მოსმენები: 1 | რეიტინგი: 4.7/5.0
+   • C002 - Four Seasons: Spring - Vivaldi (3:20)
+     Era: Baroque | Instruments: Violin, Orchestra
+     მოსმენები: 1 | რეიტინგი: 4.6/5.0
+   • C003 - Symphony No. 5 - Beethoven (7:15)
+     Era: Classical | Instruments: Orchestra
+     მოსმენები: 1 | რეიტინგი: 4.8/5.0
+   • C004 - Clair de Lune - Debussy (5:00)
+     Era: Impressionist | Instruments: Piano
+     მოსმენები: 1 | რეიტინგი: 4.9/5.0
+
+   ჯამური მოსმენები: 4
+   საშუალო რეიტინგი: 4.8/5.0
+   ეპოქების განაწილება:
+     - Romantic: 1 სიმღერა
+     - Baroque: 1 სიმღერა
+     - Classical: 1 სიმღერა
+     - Impressionist: 1 სიმღერა
+
+═══════════════════════════════════════════════
+              ანგარიშის დასასრული
+═══════════════════════════════════════════════
